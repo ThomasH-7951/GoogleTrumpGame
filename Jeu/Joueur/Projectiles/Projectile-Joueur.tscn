@@ -22,3 +22,4 @@ shape = SubResource("RectangleShape2D_8kpoo")
 
 [node name="bulletsound" type="AudioStreamPlayer" parent="." unique_id=903140990]
 stream = ExtResource("3_mxeu6")
+volume_db = -15.0

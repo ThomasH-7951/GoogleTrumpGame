@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://fxoigpnhbl7u" path="res://Jeu/Joueur/Assets_Joueur/side3.png" id="4_4vvqe"]
 [ext_resource type="Texture2D" uid="uid://cdejh822y4q3h" path="res://Jeu/Joueur/Assets_Joueur/damage.png" id="4_eymd5"]
 [ext_resource type="Texture2D" uid="uid://d4lsc36thxshd" path="res://Jeu/Joueur/Assets_Joueur/down.png" id="5_ia0qw"]
+[ext_resource type="Texture2D" uid="uid://c7rmndwehyt80" path="res://Jeu/Joueur/Assets_Joueur/pen_death.png" id="5_ykiy5"]
 [ext_resource type="Texture2D" uid="uid://bnhp1o8is5syq" path="res://Jeu/Joueur/Assets_Joueur/idle2.png" id="6_bunle"]
 [ext_resource type="Texture2D" uid="uid://cnhtd40jkpufk" path="res://Jeu/Joueur/Assets_Joueur/down2.png" id="6_pa6cv"]
 [ext_resource type="Texture2D" uid="uid://coeleus13bkf6" path="res://Jeu/Joueur/Assets_Joueur/idle 1.png" id="7_boe0e"]
@@ -21,9 +22,17 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("4_eymd5")
 }],
-"loop": true,
+"loop": 1,
 "name": &"damage",
 "speed": 0.5
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_ykiy5")
+}],
+"loop": 1,
+"name": &"death",
+"speed": 5.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -38,7 +47,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("7_boe0e")
 }],
-"loop": true,
+"loop": 1,
 "name": &"down",
 "speed": 10.0
 }, {
@@ -49,7 +58,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("7_boe0e")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
 "speed": 10.0
 }, {
@@ -66,7 +75,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("10_w224h")
 }],
-"loop": true,
+"loop": 1,
 "name": &"up",
 "speed": 10.0
 }, {
@@ -83,7 +92,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("3_8dvu6")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk",
 "speed": 10.0
 }]
@@ -108,7 +117,7 @@ Coeur_Vide = ExtResource("3_bunle")
 position = Vector2(-1, -0.9999924)
 scale = Vector2(0.4, 0.405)
 sprite_frames = SubResource("SpriteFrames_drge5")
-animation = &"idle"
+animation = &"death"
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=384101223]
 
@@ -134,6 +143,7 @@ texture = ExtResource("10_ia0qw")
 
 [node name="degatsound" type="AudioStreamPlayer" parent="." unique_id=1900355814]
 stream = SubResource("AudioStreamMP3_v7k85")
+volume_db = -5.0
 
 [node name="Zone_Colision_Joueur" type="Area2D" parent="." unique_id=1213918217]
 collision_mask = 5

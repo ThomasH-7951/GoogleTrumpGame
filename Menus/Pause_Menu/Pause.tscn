@@ -1,6 +1,17 @@
 [gd_scene format=3 uid="uid://bk62ldxc4fcyc"]
 
 [ext_resource type="Script" uid="uid://3hpvyhyhvb1t" path="res://Menus/Pause_Menu/pause.gd" id="1_p8av3"]
+[ext_resource type="FontFile" uid="uid://b0iei05vxvr17" path="res://Assets/Pixellari.ttf" id="2_hsbsi"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hsbsi"]
+
+[sub_resource type="Gradient" id="Gradient_ydvrm"]
+offsets = PackedFloat32Array(0, 0.48070174, 1)
+colors = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_5q0mg"]
+gradient = SubResource("Gradient_ydvrm")
+fill_from = Vector2(1, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_qwket"]
 font_size = 55
@@ -15,20 +26,23 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_hsbsi")
+
+[node name="TextureRect" type="TextureRect" parent="Panel" unique_id=489071496]
+layout_mode = 0
+offset_right = 1154.0
+offset_bottom = 649.0
+texture = SubResource("GradientTexture2D_5q0mg")
 
 [node name="Label" type="Label" parent="Panel" unique_id=540282032]
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -121.0
-offset_top = -42.0
-offset_right = 142.0
-offset_bottom = 34.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_hsbsi")
 text = "PAUSE"
 label_settings = SubResource("LabelSettings_qwket")
 horizontal_alignment = 1
+vertical_alignment = 1

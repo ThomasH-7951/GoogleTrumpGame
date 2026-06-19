@@ -15,6 +15,9 @@ const max_hp = 3
 var hp = 3
 @onready var death_screen = $"../DeathScreen"
 func game_over():
+	hp=0
+	update_coeurs()
+	$playersprite.animation = "death"
 	can_move = false
 	can_take_damage = false
 	get_tree().paused = true
@@ -40,9 +43,9 @@ func _ready():
 func clignoter() -> void:
 		for i in 8:
 			$playersprite.modulate.a = 0.2
-			await get_tree().create_timer(0.05).timeout
+			await get_tree().create_timer(0.05, false).timeout
 			$playersprite.modulate.a = 1.0
-			await get_tree().create_timer(0.05).timeout
+			await get_tree().create_timer(0.05, false).timeout
 
 func _physics_process(delta: float) -> void:
 
@@ -85,31 +88,33 @@ func _physics_process(delta: float) -> void:
 		if !is_instance_valid(zone):
 			continue
 		if zone.is_in_group("Zone_Degats") and can_take_damage:
-			hp -= 1
-			print("j_touché ! hp : ", hp)
-			update_coeurs()
-			$degatsound.stream = load("res://Jeu/Joueur/Assets_Joueur/degats.ogg")
-			$degatsound.play()
-			if hp <= 0:
+			if hp>1:
+				hp -= 1
+				print("j_touché ! hp : ", hp)
+				update_coeurs()
+				$degatsound.stream = load("res://Jeu/Joueur/Assets_Joueur/degats.ogg")
+				$degatsound.play()
+				
+				
+				$playersprite.play()
+				can_take_damage = false
+				can_move = false
+				$playersprite.animation = "damage"
+				$playersprite.pause()
+				await get_tree().create_timer(0.2, false).timeout
+				can_move = true
+				clignoter()
+				await get_tree().create_timer(0.8, false).timeout
+				can_take_damage = true
+				$playersprite.play()
+			else:
 				game_over()
-			
-			$playersprite.play()
-			can_take_damage = false
-			can_move = false
-			$playersprite.animation = "damage"
-			$playersprite.pause()
-			await get_tree().create_timer(0.2).timeout
-			can_move = true
-			clignoter()
-			await get_tree().create_timer(0.8).timeout
-			can_take_damage = true
-			$playersprite.play()
 	if Input.is_action_pressed("Shooting") and can_shoot:
 		var Projectile_Instance = projectile_scene.instantiate()
 		Projectile_Instance.global_position = Shooting_Point.global_position
 		owner.add_child(Projectile_Instance)
 		can_shoot = false
-		await get_tree().create_timer(0.1).timeout
+		await get_tree().create_timer(0.1, false).timeout
 		can_shoot = true
 
 func update_coeurs():

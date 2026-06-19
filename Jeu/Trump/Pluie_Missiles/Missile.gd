@@ -9,7 +9,7 @@ var explosion_scene = preload("res://Jeu/Trump/Jeffrey/Jeyffrey_Explosion/explos
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_PAUSABLE
 	var randm = (randf()*40)-40
-	var randm2 = (randf()*0.4)+0.8
+	var randm2 = ((randf()*0.4)+0.8)*0.5
 	$AudioStreamPlayer.pitch_scale=randm2
 	$AudioStreamPlayer.volume_db=randm
 	$AudioStreamPlayer.play()
@@ -33,7 +33,7 @@ func _on_missile_body_entered(body: Node2D) -> void:
 			$Missile.hide()
 			monitoring = false
 			
-			await get_tree().create_timer(0.4).timeout
+			await get_tree().create_timer(0.4, false).timeout
 			print("je_free")
 			queue_free()
 	if body.is_in_group("Joueur"):
@@ -48,7 +48,7 @@ func _on_missile_body_entered(body: Node2D) -> void:
 		$Missile.hide()
 		monitoring = false
 		
-		await get_tree().create_timer(0.4).timeout
+		await get_tree().create_timer(0.4, false).timeout
 		print("je_free")
 		queue_free()
 

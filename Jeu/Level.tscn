@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bu5i4ivmojr3i" path="res://Jeu/arene_boss.png" id="1_65ndq"]
 [ext_resource type="PackedScene" uid="uid://dnnt144ejv6q6" path="res://Jeu/Joueur/Joueur.tscn" id="2_w5nfh"]
-[ext_resource type="AudioStream" uid="uid://cwh25bghv6vs2" path="res://Jeu/trump boss-01.ogg" id="3_d1tls"]
+[ext_resource type="AudioStream" uid="uid://bqppuus2nspxe" path="res://Assets/music_2.ogg" id="3_uke1v"]
 [ext_resource type="PackedScene" uid="uid://c4cwr7vj03le7" path="res://Menus/Death_Screen/DeathScreen.tscn" id="4_w1qy2"]
 [ext_resource type="PackedScene" uid="uid://ctkb5ccb1bsje" path="res://Jeu/Trump/trump.tscn" id="5_65ndq"]
 [ext_resource type="PackedScene" uid="uid://dynidv8kyqspk" path="res://Menus/Win_Screen/WinScreen.tscn" id="5_uke1v"]
@@ -57,7 +57,8 @@ shape = SubResource("RectangleShape2D_fjf3y")
 position = Vector2(579, 384)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=135327283]
-stream = ExtResource("3_d1tls")
+stream = ExtResource("3_uke1v")
+volume_db = -10.0
 autoplay = true
 parameters/looping = true
 

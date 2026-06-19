@@ -1,0 +1,17 @@
+res://Jeu/Joueur/Projectiles/Projectile-Joueur.tscn::04f0ef73df60a487e42bf039bcaecff2::1782199406::res://.godot/exported/133200997/export-f0bfd07ae4e1ead8a9179578270b0e07-Projectile-Joueur.scn
+res://Jeu/Joueur/Joueur.tscn::9d383d09edb5ac805d6e941e6e38bdeb::1782123525::res://.godot/exported/133200997/export-536b1c9f2b1523937423798b92a6adff-Joueur.scn
+res://Jeu/Trump/JDVance/JDvance.tscn::ae39b84060528c5b237905c571c4b5a9::1781006987::res://.godot/exported/133200997/export-73749dfa2f6c8f0a63d8d648b65a8c35-JDvance.scn
+res://Jeu/Trump/Jeffrey/Jeyffrey_Explosion/explosion.tscn::21174fa3be736a3681c6f44978e1bce9::1782123266::res://.godot/exported/133200997/export-867e737e31bc593b795fe331b73d3e6b-explosion.scn
+res://Jeu/Trump/Jeffrey/JeffreyEpstein.tscn::c500b4814ed48ffe09f6602bbd0ea2f4::1780906902::res://.godot/exported/133200997/export-8cc1f03c8825c6b0465b6a6c1f6b28b1-JeffreyEpstein.scn
+res://Jeu/Trump/Pluie_Missiles/Manager.tscn::5df06127bd70859551549a9615fd72d4::1781006987::res://.godot/exported/133200997/export-e33aa34429623361c80138c33dfbe837-Manager.scn
+res://Jeu/Trump/Pluie_Missiles/Missile.tscn::81348bded37d1ea8b84a8f440cdc4d32::1781987618::res://.godot/exported/133200997/export-de20f6919f705473645d3c6489a3fe57-Missile.scn
+res://Jeu/Trump/Pluie_Missiles/Zone_Missiles.tscn::28d6b02371bf18835713344b90b12f85::1781987531::res://.godot/exported/133200997/export-2be9dd5de72f4d4242683b27282f8db9-Zone_Missiles.scn
+res://Jeu/Trump/dialogue.tscn::ad98710a79964f8c69c2f7e28baf099a::1781884865::res://.godot/exported/133200997/export-140d115ac80d8efe5394c7169fd8ef6d-dialogue.scn
+res://Jeu/Trump/mechanttest.tscn::d0ec3b6517b6f1fd863e15b0adde947a::1781006985::res://.godot/exported/133200997/export-8920fcca9cb8b855afacaf9b9d2180eb-mechanttest.scn
+res://Jeu/Trump/trump.tscn::1dba5e75b76dc78a1b562a5991f88565::1781987473::res://.godot/exported/133200997/export-a6784f2e26e2253c8aaa83e4cc694643-trump.scn
+res://Jeu/Level.tscn::77482cfb904b28bb02d1cb2f64830f2c::1781987507::res://.godot/exported/133200997/export-dc09189fe3287ab7f55e89a4f53bac81-Level.scn
+res://Menus/Death_Screen/DeathScreen.tscn::d3bf77fbd46c755bfe39fd57c788ce15::1781981548::res://.godot/exported/133200997/export-91b2ee873485f1099049acc43c57917a-DeathScreen.scn
+res://Menus/Pause_Menu/Pause.tscn::2a0a159599f0f4affb06f58b7d799b71::1781979810::res://.godot/exported/133200997/export-c27b69c0539fe2a94711d495e7383b82-Pause.scn
+res://Menus/Prologue/prologue.tscn::dedbb73c3ccfad176dc7aaf545903f4b::1781006985::res://.godot/exported/133200997/export-0ff9a48a30aa008bd85cde3af67b4b3e-prologue.scn
+res://Menus/Start_Menu/Menu.tscn::e7ee5f5499561f450351e973fa640fe3::1781884865::res://.godot/exported/133200997/export-11529f86444d72c0b3b05c108f0b816a-Menu.scn
+res://Menus/Win_Screen/WinScreen.tscn::523eb9f5fddc646d25e48b216f34db01::1781884865::res://.godot/exported/133200997/export-80161849ed079ebd673f0f58a8ec5afa-WinScreen.scn
